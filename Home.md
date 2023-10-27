@@ -26,4 +26,4 @@
 ## Contributors
 - [gychoi](https://github.com/sideseal)
 - [jwoo](https://github.com/Jiwon-Woo)
-- [Seowoo Kim](https://github.com/seo-wo)
+- [seowokim](https://github.com/seo-wo)
