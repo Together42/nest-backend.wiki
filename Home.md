@@ -14,7 +14,7 @@
 - 영어만 사용합니다.
 - [main](https://github.com/Together42/nest-backend/tree/main) 브랜치는 운영서버 배포, [dev](https://github.com/Together42/nest-backend/tree/dev) 브랜치는 개발서버 배포에 활용합니다.
 - main이 디폴트 브랜치, dev는 main에서 분기된 브랜치입니다.
-- 새로운 브랜치를 만들때는 dev로 부터 분기합니다. 개발 완료후에는 dev로 병합하고, 추후 main으로 최종 병합을 진행합니다.
+- 새로운 브랜치를 만들때는 dev로 부터 분기합니다. 개발 완료후에는 dev로 병합하고, 추후 dev에서 main으로 최종 병합합니다.
 - 브랜치 이름은 [issue](https://github.com/Together42/nest-backend/issues) 번호를 활용하여 짓습니다. ex) `{issue 번호}-{issue 내용 요약}`
 - 참고로 issue 내용 자체는 한글/영어 제약없이 자유롭게 작성합니다.
 
