@@ -1,3 +1,9 @@
+# 설명
+- 이 프로젝트는 [JavaScipt/Express로 구현되어 있던 백엔드](https://github.com/Together42/backend)를 TypeScipt/NestJS로 리팩토링하는 프로젝트입니다.
+- API와 DB도 재설계했으며, 변경 사항은 각각 [API 변경 사항](https://github.com/Together42/nest-backend/wiki/API-%EB%B3%80%EA%B2%BD-%EC%82%AC%ED%95%AD)과 [DB 변경 사항](https://github.com/Together42/nest-backend/wiki/DB-%EB%B3%80%EA%B2%BD-%EC%82%AC%ED%95%AD) 페이지에서 서술합니다.
+
+<br />
+
 # 규칙
 ## 회의
 - 최소 주 1회 오프라인 정기회의를 합니다.
@@ -23,7 +29,7 @@
 
 <br />
 
-## Contributors
+# Contributors
 - [gychoi](https://github.com/sideseal)
 - [jwoo](https://github.com/Jiwon-Woo)
 - [seowokim](https://github.com/seo-wo)
