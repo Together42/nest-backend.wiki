@@ -13,7 +13,7 @@
 - 테이블명을 단수로 통일
 - info 라는 접미사 제외
 - 생성 및 삭제 시간을 알 수 있도록 timestamp 찍기
-- 게시판은 임시로 닫을 예정이므로, 게시판 관련 테이블(`board`, `board_comment`, `board_attend_members`, `image_info`)은 제외
+- 게시판은 임시로 닫을 예정이므로, 게시판 관련 테이블(`board`, `board_comment`, `board_attend_members`, `image_info`) 제외
 
 ## users → user
 
