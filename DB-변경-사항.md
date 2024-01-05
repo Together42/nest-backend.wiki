@@ -1,4 +1,4 @@
-# ERD
+# ERD 비교
 ## 변경 전 ERD
 ![변경 전 ERD](https://github.com/Together42/nest-backend/assets/74581396/4a3edae7-31a9-4e14-9acb-eb1ed4d7f4b7)
 
@@ -16,7 +16,6 @@
 - 게시판은 임시로 닫을 예정이므로, 게시판 관련 테이블(`board`, `board_comment`, `board_attend_members`, `image_info`) 제외
 
 ## users → user
-
 - 구글 OAuth 도입으로 `password` 삭제
 - `intra_id` 는 42에서만 특수하게 쓰이는 표현이므로 `intra_id` → `nickname` 변경
   - `nickname` 굳이 pk로 사용하지 않고 유니크 속성만 부여
