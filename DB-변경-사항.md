@@ -34,7 +34,7 @@
 ## attendance_info → meetup_attendee
 - 무엇에 대한 참석 정보인지 명확하지 않으므로 테이블 명을 밋업 이벤트 참석자라고 명시
 
-## rotation → rotation & rotation_attendee 로 분리
+## rotation → rotation & rotation_attendee
 - 기존에는 **사서 로테이션 신청 정보**와 **사서 로테이션 확정일 정보**가 한 테이블에 있었으나, 주제에 따라 분리
 - 유저의 닉네임은 변경될 수도 있는 요소이니 user의 pk를 외래키로 가져다 쓰는 것을 제안. `intra_id` → `user_id`
 - 로테이션 배정에 반영하는 참석 불가일 `attendLimit`은 `string` → `json` 타입 변경
