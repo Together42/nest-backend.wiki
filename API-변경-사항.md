@@ -9,7 +9,19 @@
 <img width="809" alt="스크린샷 2024-01-06 오후 5 02 16" src="https://github.com/Together42/nest-backend/assets/74581396/5ee4a26b-0c38-47cf-b577-7a5af10ff69d">
 
 ### 변경 후
-<img width="809" alt="스크린샷 2024-01-06 오후 5 03 14" src="https://github.com/Together42/nest-backend/assets/74581396/08205b21-8f92-4cd0-8396-d9b7c11f7a90">
+<img width="809" alt="스크린샷 2024-01-06 오후 5 24 02" src="https://github.com/Together42/nest-backend/assets/74581396/1bdca699-ea5c-43f6-8d36-d5d8de20187f">
+
+### 변경 사항
+- 자체 로그인에서 구글 OAuth로 대폭 수정 예정
+- 구글 OAuth 도입으로 몇 가지 API 삭제
+  - 인증 메일 보내기 ( `/auth/mail` )
+  - 메일 검증 ( `/auth/cert` )
+  - 내 비밀번호 수정 ( `/auth/password/{id}` )
+- 사용하지 않는 API 삭제
+  - 전체 유저 목록 조회 ( `/auth/userList` )
+  - 특정 유저 조회 ( `/auth/userInfo/{id}` )
+- 자기 자신의 정보를 조회하는 `/auth/me` 는 user에 더 어울리는 거 같아 `/users/me`로 변경
+- 리프레시 토큰을 새로 발급해주는 `/auth/refresh` API 추
 
 <br/><br/>
 
@@ -19,6 +31,19 @@
 
 ### 변경 후
 <img width="809" alt="스크린샷 2024-01-06 오후 5 04 32" src="https://github.com/Together42/nest-backend/assets/74581396/61ec8a93-b7db-48ec-9899-598dd73eff61">
+
+### 변경 사항
+- `/together` → `/meetups`로 변경
+  - together 의 의미가 모호하다고 느껴서 변경
+- **POST** `/together/register` → `/meetups/:id/attendance` (특정 이벤트 참석)
+  - 특정 이벤트에 대한 참석이므로 id를 포함하여 계층 구조 표현
+  - DB나 로테이션에서 참석을 표현할 때 사용하는 용어인 attend의 명사형 사용
+- **DELETE** `/together/unregister/{id}` → `/meetups/:id/attendance` (특정 이벤트 취소)
+  - 특정 이벤트 참석 api와 통일성 부여
+- **POST** `/together/matching` → `/meetups/:id/matching` (특정 이벤트 팀 매칭)
+  - 특정 이벤트에 대한 팀 매칭이므로 id를 포함하여 계층 구조 표현
+- **GET** `/together/matching/{id}` & **GET** `/together/matching` API 삭제
+  -  **GET** `/meetups/matching/{id}` API와 유사함
 
 
 <br/><br/>
