@@ -22,7 +22,7 @@
   - 전체 유저 목록 조회 ( `/auth/userList` )
   - 특정 유저 조회 ( `/auth/userInfo/{id}` )
 - 자기 자신의 정보를 조회하는 `/auth/me` 는 user에 더 어울리는 거 같아 `/users/me`로 변경
-- 리프레시 토큰을 새로 발급해주는 `/auth/refresh` API 추
+- 리프레시 토큰을 새로 발급해주는 `/auth/refresh` API 추가
 
 <br/><br/>
 
