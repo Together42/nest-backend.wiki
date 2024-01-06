@@ -43,8 +43,9 @@
 - **POST** `/together/matching` → `/meetups/:id/matching` (특정 이벤트 팀 매칭)
   - 특정 이벤트에 대한 팀 매칭이므로 id를 포함하여 계층 구조 표현
 - **GET** `/together/matching/{id}` & **GET** `/together/matching` API 삭제
-  -  **GET** `/meetups/matching/{id}` API와 유사함
-
+  - **GET** `/meetups/matching/{id}` API와 유사함
+- **GET** `/together/point` → `/users/ranking` 이동
+  - 유저의 랭킹을 조회하는 API 이므로 유저쪽으로 이동
 
 <br/><br/>
 
@@ -54,6 +55,10 @@
 
 ### 변경 후
 <img width="809" alt="스크린샷 2024-01-06 오후 5 05 57" src="https://github.com/Together42/nest-backend/assets/74581396/95ed1d79-8157-4013-afe8-b06e6eb8d35a">
+
+### 변경 사항
+- 유저 목록 조회( `/user/userList` ) 안써서 삭제
+- 유저의 사서 활동 여부를 수정하는 **PATCH** `/users/activity` API 추가
 
 <br/><br/>
 
