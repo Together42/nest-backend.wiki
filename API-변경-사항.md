@@ -1,6 +1,7 @@
 ## 전체
 - 컬렉션은 복수형으로 표현
 - 리소스에 대한 행위는 method로 표현
+- 임시로 운영을 중지한 게시판(board) API는 제외
 
 <br/>
 
@@ -68,3 +69,16 @@
 
 ### 변경 후
 <img width="809" alt="스크린샷 2024-01-06 오후 5 07 30" src="https://github.com/Together42/nest-backend/assets/74581396/722cae18-25e9-4e0b-bf57-57edf275cfe8">
+
+### 변경 사항
+- **GET** `/rotations/today` (당일 사서 조회) API 추가
+  - 사서 로테이션 조회 API에서도 뽑아낼 수 있는 정보이지만, 사용처가 달라 새로 추가
+- `/attend` -> `/attendance` 동사대신 명사형으로 표기
+- **PATCH** `/rotation/update` → `/rotations/:id` (사서 로테이션 확정일 수정)
+  - 행동(update)은 url이 아닌 method(PATCH)로 표현
+- **DELETE** `/rotation/update` → `/rotations/:id` (본인 로테이션 확정일 삭제)
+  - 행동은 url이 아닌 method로 표현하며, 정확한 의미표현을 위해 method는 DELETE로 결정
+- **GET** `/rotations/today` (본인 로테이션 추가) API 추가
+  - 달력에서 바로 자신의 근무를 추가할 때 **PATCH** `/rotation/update` → `/rotations/:id`를 사용함
+  - 하지만 생성과 수정 사이에는 차이점이 있는데, 바로 인가 부분이다.
+  - 수정은 타인의 근무 일정도 가능하지만 생성은 본인 것만 가능해야하므로, API를 두개로 분리한다.
