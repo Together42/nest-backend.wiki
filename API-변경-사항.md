@@ -9,7 +9,7 @@
 <img width="809" alt="스크린샷 2024-01-06 오후 5 02 16" src="https://github.com/Together42/nest-backend/assets/74581396/5ee4a26b-0c38-47cf-b577-7a5af10ff69d">
 
 ### 변경 후
-<img width="809" alt="스크린샷 2024-01-06 오후 5 24 02" src="https://github.com/Together42/nest-backend/assets/74581396/1bdca699-ea5c-43f6-8d36-d5d8de20187f">
+<img width="809" alt="스크린샷 2024-01-06 오후 5 40 36" src="https://github.com/Together42/nest-backend/assets/74581396/67b16935-0069-4eea-8c22-8af40cc50955">
 
 ### 변경 사항
 - 자체 로그인에서 구글 OAuth로 대폭 수정 예정
